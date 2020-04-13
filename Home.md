@@ -2,7 +2,7 @@
 
 (Very) Short instructions:
 
-- Add the src folder to your project. You need jpos version 1.14, JavaFX and Xalan-J (and those jar
+- Add the src folder to your project. You need jpos version 1.14, JavaFX and Xalan-J 2.7.2 (and those jar
  files your service implementations need).
 
 - Currently, FiscalPrinter and POSPrinter cannot be tested, all other device classes supported by JavaPOS-SPF are supported.
