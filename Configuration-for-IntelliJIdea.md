@@ -1,0 +1,44 @@
+# Configuration for IntellijIdea
+
+After checking out from Github, create a new project from IntellijIdea as follows:
+
+<ul> <li/> Create a new project via <i>File -> New -> Project from existing source</i>
+
+* Select the git repository folder
+
+* Select _Create project from existing source_. If you do not want to have Idea project files
+ within repository, adjust _Project location_ to be outside the repository.
+
+* Select JDK of your choice. Version must be &ge; 6.
+
+* Leave all other options unchanged, press _Next_ and _Finish_.
+<li/> Adjust project structure via <i>File -> Project Structure...</i>
+
+* Add the following libraries to module _JavaPOS-SPF-Test_:
+<ul><ul>
+<li/> Jpos 1.14: jpos114.jar
+<li/> JavaFX 11: javafx-swt.jar, javafx.base.jar, javafx.controls.jar, javafx.fxml.jar, javafx.graphics.jar, javafx.media.jar, javafx.swing.jar, javafx.web.jar
+<li/> Xalan-J 2.7.2: serializer.jar, xalan.jar, xercesImpl.jar, xml-apis.jar
+<li/> JavaPOS-SPF (if used for device service implementation): JavaPOS-SPF.jar
+<li/> Jar files used by device services to be tested, e.g. for sample present in jpos.xml: e.g. SampleCoinDispenser.jar
+</ul>
+<li/> To generate a jar file, add artifact via <i>Add Artifacts -> jar -> From modules with dependencies</i>:
+<ul>
+<li/> Main class: <i>Main (SPF_Test)</i>,
+<li/> Select <i>Copy to the output directory and link via manifest</i>.
+</ul>
+</ul>
+<li/> The run configuration should be adjusted via <i>Run</i> or <i>Debug -> Edit configurations</i>:
+<ul>
+<li/> First, select <i>Create new Application configuration</i>,
+<li/> Main class: <i>Main (SPF_Test)</i>,
+<li/> VM options: <i>--module-path <JavaFX-path>/lib --add-modules=javafx.controls,javafx.fxml</i>,
+<li/> Working Directory: <i>Should be outside the git repository</i>.
+<li/>
+</ul>
+</ul>
+
+* Copy _xpos.xml_ and _jcl.dtd_ to working directory.
+
+* Run or Debug using just created configuration.
+ 
