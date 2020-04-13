@@ -1,4 +1,3 @@
-# Configuration for IntellijIdea
 
 After checking out from Github, create a new project from IntellijIdea as follows:
 
