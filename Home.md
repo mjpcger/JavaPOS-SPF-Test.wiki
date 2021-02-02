@@ -1,6 +1,4 @@
-### Wiki pages will be added later.
-
-(Very) Short instructions:
+### (Very) Short instructions:
 
 - Add the src folder to your project. You need jpos version 1.14, JavaFX and Xalan-J 2.7.2 (and those jar
  files your service implementations need).
