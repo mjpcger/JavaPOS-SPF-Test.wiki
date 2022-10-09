@@ -10,4 +10,8 @@ for the devices you like to test. You can remove the sample JposEntry if you wan
 If you want to use the POSKeyboard sample of the SampleCombiDevice, you must copy the property file
 ___SampleCombiDevice.Device.properties___ into the working directory as well.<br>
 If you want to use a serial connection via the SerialIOJNALinux implementation and the default properties do not work for
-yous OS, you must create a ___de.gmxhome.conrad.JNALinux.JnaLinuxSerial.properties___ property file as well.
+yous OS, you must create a ___de.gmxhome.conrad.JNALinux.JnaLinuxSerial.properties___ property file as well.<br>
+ If you plan to test a service implementation of an ElectronicValueRW device, and if you need to test ElectronicValueRW methods
+ that need an Object type parameter that is not a String, you need a jar file that contains a class factory for such an Object as well.
+There are two opportunities: A class with a constructor that consumes one String parameter or a static method with one String parameter that
+returns an Object of the required type. 
