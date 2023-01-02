@@ -1,6 +1,6 @@
 ### (Very) Short instructions:
 
-- Add the src folder to your project. You need jpos version 1.14 or above, JavaFX, Xalan-J 2.7.2 and JavaPOS-SPF (and those jar
+- Add the src folder to your project. You need jpos version 1.15 or above, JavaFX, Xalan-J 2.7.2 and JavaPOS-SPF (and those jar
  files your service implementations or JavaPOS-SPF need).
 
 - All device classes supported by JavaPOS-SPF are supported.
