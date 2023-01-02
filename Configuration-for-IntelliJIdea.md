@@ -15,10 +15,11 @@ After checking out from Github, create a new project from IntellijIdea as follow
 
 * Add the following libraries to module _JavaPOS-SPF-Test_:
 <ul><ul>
-<li/> Jpos 1.14: jpos114.jar
+<li/> Jpos 1.15: javapos-1.15.1.jar
+<li/> Xerces 1.2.3: xerces-1.2.3.jar
 <li/> JavaFX 11: javafx-swt.jar, javafx.base.jar, javafx.controls.jar, javafx.fxml.jar, javafx.graphics.jar, javafx.media.jar, javafx.swing.jar, javafx.web.jar
-<li/> Xalan-J 2.7.2: serializer.jar, xalan.jar, xercesImpl.jar, xml-apis.jar
 <li/> JavaPOS-SPF (if used for device service implementation): JavaPOS-SPF.jar
+<li/> Log4pos 1.0.1: Log4pos.jar
 <li/> Jar files used by device services to be tested, e.g. for sample present in jpos.xml: e.g. SampleCoinDispenser.jar
 </ul>
 <li/> To generate a jar file, add artifact via <i>Add Artifacts -> jar -> From modules with dependencies</i>:
