@@ -8,7 +8,7 @@ After checking out from Github, create a new project from IntellijIdea as follow
 * Select _Create project from existing source_. If you do not want to have Idea project files
  within repository, adjust _Project location_ to be outside the repository.
 
-* Select JDK of your choice. Version must be &ge; 6.
+* Select JDK of your choice. Version must be &ge; 6, but should be &ge; 8 because the standard jar files for jpos version 1.15 will be generated with version 8 as well.
 
 * Leave all other options unchanged, press _Next_ and _Finish_.
 <li/> Adjust project structure via <i>File -> Project Structure...</i>
