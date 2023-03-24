@@ -9,6 +9,8 @@
 for the devices you like to test. You can remove the sample JposEntry if you want.<br>
 If you want to use the POSKeyboard sample of the SampleCombiDevice, you must copy the property file
 ___SampleCombiDevice.Device.properties___ into the working directory as well.<br>
+If you want to use the RFIDScanner sample of the SampleDummyDevice module, you can specify tag ID and user data of RFID labels to be simulated
+in __RFIDScannerSampleTags.txt__. One line per RFID label, line separator can be CR, LF, CR LF or LF CR. Each line consists of pairs of hexadecimal values, where the first value of each pair represent a tag ID and the following value the corresponding userdata. Values are separated each by one space.<br>
 If you want to use a serial connection via the SerialIOJNALinux implementation and the default properties do not work for
 yous OS, you must create a ___de.gmxhome.conrad.JNALinux.JnaLinuxSerial.properties___ property file as well.<br>
  If you plan to test a service implementation of an ElectronicValueRW device, and if you need to test ElectronicValueRW methods
