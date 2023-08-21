@@ -15,6 +15,7 @@ After checking out from Github, create a new project from IntellijIdea as follow
 
 * Add the following libraries to module _JavaPOS-SPF-Test_:
 <ul><ul>
+<li/> Jpos 1.16: As long as not officially available, add Jpos11.Dummy.jar. It must be specified above jpos 1.15 to overwrite some classes.
 <li/> Jpos 1.15: javapos-1.15.1.jar
 <li/> Xerces 1.2.3: xerces-1.2.3.jar
 <li/> JavaFX 11: javafx-swt.jar, javafx.base.jar, javafx.controls.jar, javafx.fxml.jar, javafx.graphics.jar, javafx.media.jar, javafx.swing.jar, javafx.web.jar
