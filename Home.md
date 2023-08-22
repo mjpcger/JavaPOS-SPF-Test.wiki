@@ -1,12 +1,12 @@
 ### (Very) Short instructions:
 
-- Add the src folder to your project. You need jpos version 1.15 or above, JavaFX, and JavaPOS-SPF (and those jar
- files your service implementations, JavaPOS-SPF or jpos need).
+- Add the src folder to your project. You need JavaPOS version 1.15 or above, JavaFX, and JavaPOS-SPF (and those jar
+ files your service implementations, JavaPOS-SPF or jpos need). In addition to the dependencies described [here](https://github.com/mjpcger/JavaPOS-SPF/wiki/Overview), you need Xalan-J as well. You find the corresponding jar file [here](https://repo1.maven.org/maven2/xalan/xalan/2.7.3/xalan-2.7.3.jar).
 
 - All device classes supported by JavaPOS-SPF are supported.
 
 - ___jcl.dtd___ and ___jpos.xml___ must be in the working directory of the test application. You must add JposEntry tags
-for the devices you like to test. You can remove the sample JposEntry if you want.<br>
+for the devices you like to test. You can remove the sample JposEntry if you want. A description of jpos properties that can be specified in all services implemented on base of JavaPOS-SPF can be found [here](https://mjpcger.github.io/JavaPOS-SPF/JavaDoc/de/gmxhome/conrad/jpos/jpos_base/JposBaseDevice.html). To find the description of additional jpos properties that can be specified for the sample services, navigate to the [JavaPOS-SPF JavaDoc](https://mjpcger.github.io/JavaPOS-SPF/JavaDoc/index.html), click on the corresponding **Sample** link (e.g. **[SampleFiscalPrinter](https://mjpcger.github.io/JavaPOS-SPF/JavaDoc/SampleFiscalPrinter/package-summary.html)**) and the corresponding **Device** link (for the SampleFiscalPrinter, you find it [here](https://mjpcger.github.io/JavaPOS-SPF/JavaDoc/SampleFiscalPrinter/Device.html)).<br>
 If you want to use the POSKeyboard sample of the SampleCombiDevice, you must copy the property file
 ___SampleCombiDevice.Device.properties___ into the working directory as well.<br>
 If you want to use the RFIDScanner sample of the SampleDummyDevice module, you can specify tag ID and user data of RFID labels to be simulated
