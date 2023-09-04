@@ -20,7 +20,7 @@ After checking out from Github, create a new project from IntellijIdea as follow
 <li/> Xerces 1.2.3: xerces-1.2.3.jar
 <li/> JavaFX 11: javafx-swt.jar, javafx.base.jar, javafx.controls.jar, javafx.fxml.jar, javafx.graphics.jar, javafx.media.jar, javafx.swing.jar, javafx.web.jar
 <li/> JavaPOS-SPF (if used for device service implementation): JavaPOS-SPF.jar
-<li/> Log4pos 1.0.1: Log4pos.jar
+<li/> Log4pos 1.0.2: Log4pos.jar
 <li/> Jar files used by device services to be tested, e.g. for sample present in jpos.xml: e.g. SampleCoinDispenser.jar
 </ul>
 <li/> To generate a jar file, add artifact via <i>Add Artifacts -> jar -> From modules with dependencies</i>:
