@@ -1,7 +1,7 @@
 ### (Very) Short instructions:
 
-- Add the src folder to your project. You need JavaPOS version 1.15 or above, JavaFX, and JavaPOS-SPF (and those jar
- files your service implementations, JavaPOS-SPF or jpos need). In addition to the dependencies described [here](https://github.com/mjpcger/JavaPOS-SPF/wiki/Overview), you need Xalan-J as well. You find the corresponding jar file [here](https://repo1.maven.org/maven2/xalan/xalan/2.7.3/xalan-2.7.3.jar).
+- Add the src folder to your project. You need JavaPOS version 1.16 or above, JavaFX, and JavaPOS-SPF (and those jar
+ files your service implementations, JavaPOS-SPF or jpos need). In addition to the dependencies described [here](https://github.com/mjpcger/JavaPOS-SPF/wiki/Overview), you need Xalan-J as well. You find the corresponding jar file [here](https://repo1.maven.org/maven2/xalan/xalan/2.7.3/xalan-2.7.3.jar). However, as long as JavaPOS 1.16 is not officially supported, you can used the snapshots as specified in the JavaPOS-SPF wiki as workaround.
 
 - All device classes supported by JavaPOS-SPF are supported.
 
